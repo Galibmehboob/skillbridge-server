@@ -1,0 +1,1 @@
+export const COLLABORATION_COLLECTION = "collaborations";

@@ -21,10 +21,10 @@ app.get("/", (_req: Request, res: Response) => {
   });
 });
 
+app.use(express.json());
 
 app.use("/api", router);
 
 
-app.use(express.json());
 
 export default app;
