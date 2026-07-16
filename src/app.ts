@@ -1,6 +1,7 @@
 import cors from "cors";
 import "dotenv/config";
 import router from "./routes/index.js";
+import adminRoutes from "./modules/admin/admin.route.js";
 import type { Request, Response } from "express";
 import express from "express";
 
@@ -20,6 +21,11 @@ app.get("/", (_req: Request, res: Response) => {
     message: "SkillBridge Server is running.",
   });
 });
+
+app.use(
+"/api/admin",
+adminRoutes
+);
 
 app.use(express.json());
 
